@@ -45,3 +45,37 @@ https://docs.google.com/forms/d/e/1FAIpQLSftOAti2-DaHpmKBfV1ysrrtKHQ_pyIYavceM49
 
 * Any other suggestions for improvement
 
+### Post-Playtesting
+
+I had four peers playtest my prototype and I received many important insights from their feedbacks. 
+
+## Notes from playtesting
+
+* A common reaction for most playtesters, I noted that most people tried jump from one platform to another despite that the distance was designed for building tiles from other platforms using the Ray Cast Hit. This may have been due to the fact that the pointer mouse would only appear when clicking esc and that it was not present on the screen (therefore, their initial reaction was to jump rather than instantiate). 
+
+* The build mechanic wasn't as optimized, since it was sometimes hard for players to press esc and left click while trying to avoid the zombies. I got some feedback about how this mechanic wasn't super intuitive. 
+
+* Once playtesters realized that you could build from a far distance (to which there was mixed reactions: some liked it, some found it less interesting), they would try to "cheat"/"abuse" the mechanic and built as far and as tall as possible to get to their destinations using that mechanic rather than relying on pre-existing tiles that were placed. 
+
+* There were some buggy features such as the player getting stuck in their own building tiles as well as a lag when creating platform (because the click mechanic that created the tiles wasn't clear). 
+
+* Having more zombies spawning as the game progress would make the game more interesting.
+
+* Certain features would be nice to have implemented such as a dying screen (Game over), being able to shoot the zombies, 
+
+* Playtesters found the prototype challenging and engaging (due to the fact that they had to run AND build). 
+
+
+## Reflection on result of playtest
+
+* The initial feeling and reaction I wanted out of the players was tension and stress, but most players found it the prototype challenging and funny instead. So the answer to my design question is that this prototype creates a more tactical and engaging attitude. It is more an active game than the initial feeling I expected. 
+
+* I think that implementing a visual aim for the mouse click button would be useful for the player to be able to properly 
+
+* Code a re-spawn function to spawn zombies around to create more panic
+
+* Re-consider if the players should be able to have a range when instantiating tiles from other tiles. Also implement the ability to allow players to remove platforms with the right mouse click to resolve the bug of them getting stuck inside their own tiles. 
+
+* Re-balance the level of difficulty as well as the fake safe havens (spawn a group of zombies there). 
+
+* Re-consider the style of the game (floating zombies could be more floating monsters). 
