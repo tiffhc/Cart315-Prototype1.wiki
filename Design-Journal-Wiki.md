@@ -50,6 +50,7 @@ https://docs.google.com/forms/d/e/1FAIpQLSftOAti2-DaHpmKBfV1ysrrtKHQ_pyIYavceM49
 I had four peers playtest my prototype and I received many important insights from their feedbacks. 
 
 ## Notes from playtesting
+The responses of the playtesters were recorded here: https://docs.google.com/spreadsheets/d/1WlJPb2L_Otj83lO7IElEFNN7chGJIauJHL68eQ8JFdg/edit?usp=sharing
 
 * A common reaction for most playtesters, I noted that most people tried jump from one platform to another despite that the distance was designed for building tiles from other platforms using the Ray Cast Hit. This may have been due to the fact that the pointer mouse would only appear when clicking esc and that it was not present on the screen (therefore, their initial reaction was to jump rather than instantiate). 
 
